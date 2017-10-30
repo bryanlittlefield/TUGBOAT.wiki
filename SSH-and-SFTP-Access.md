@@ -5,7 +5,7 @@
 - - - -
 
 ## Login to Web Container Using SFTP Client
-First, un-comment out the port mapped to `2222:22` in the `docker-compose.yml` file. This is currently commented out for security reasons. 
+First, un-comment the port mapped to `2222:22` in the `docker-compose.yml` file. This is currently commented out for security reasons. 
 
 If using default settings the login for SFTP is the following:
 
