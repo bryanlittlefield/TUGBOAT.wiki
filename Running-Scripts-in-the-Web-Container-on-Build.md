@@ -1,6 +1,6 @@
 ### TUGBOAT version 2.2.3 added the ability to mount files and scripts and then run a `build.sh` script post building the web service container.
 
-Files and Directories placed in the TUGBOAT root under `./scripts/build-files` will be automatically added to `/usr/local/bin/build-files/` and then the build.sh script will run to execute. This allows for adding addtional packages, replacing configurations, or adding any customizations you can think of control through the build.sh script.
+Files and Directories placed in the TUGBOAT root under `./scripts/build-files` will be automatically added to `/usr/local/bin/build-files/` and then the build.sh script will run to execute. This allows for adding additional packages, replacing configurations, or adding any customizations you can think of control through the build.sh script.
 
 ----------------------------
 
