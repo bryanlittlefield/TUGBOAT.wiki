@@ -4,7 +4,7 @@ Files and Directories placed in the TUGBOAT root under `./scripts/build-files` w
 
 ----------------------------
 
-Below is an example of for adding the imagemagick library.
+Below is an example of for adding the **imagemagick** library.
 
 In the `./scripts/build-files/build.sh file`
 
