@@ -2,6 +2,10 @@
 
 Files and Directories placed in the TUGBOAT root under `./scripts/build-files` will be automatically added to `/usr/local/bin/build-files/` and then the build.sh script will run to execute. This allows for adding additional packages, replacing configurations, or adding any customizations you can think of control through the build.sh script.
 
+Note that to enable this feature, the BUILD_FILES flag in the .env file must be set to true:
+`BUILD_FILES=true`
+
+
 ----------------------------
 
 Below is an example of for adding the **imagemagick** library.
