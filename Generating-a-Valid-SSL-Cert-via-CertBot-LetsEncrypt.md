@@ -1,4 +1,4 @@
-**Run the following command**
+**Run the following command on your Docker host after the TUGBOAT has been built and running**
 ```
 docker exec -it {PROJECT_NAME}_web sh /usr/local/bin/tugboat-cert/certbot.sh && docker kill --signal='USR1' {PROJECT_NAME}
 ```
