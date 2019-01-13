@@ -1,8 +1,8 @@
-Within the `docker-compose.yml` file you can update which version of the image to pull by specifying version in replace of latest (see below)
+Within the `.env` file you can specify which version of php/mysql you would like to use by editing the `PHP_VERSION||MYSQL_VERSION` environment variable. You also can edit the `docker-compose.yml` file directly (not recommended) to declare the image you would like to pull  (see below)
 
 ```
 web:
-    image: bryanjlittlefield/tugboat-php:5.6
+    image: bryanjlittlefield/tugboat-php:7.2
     volumes:
         - ./var/log/apache2:/var/log/apache2
         # Example of a Host Mounted Volume
@@ -16,4 +16,4 @@ db:
         - ./var/lib/mysql:/var/lib/mysql
 ```
 
-> Currently TUGBOAT supports MySQL 5.5, 5.6, 5.7 and PHP Versions 5.6, 7.0, 7.1
+> Currently TUGBOAT supports MySQL 5.5, 5.6, 5.7 and PHP Versions 5.6, 7.0, 7.1, 7.2
