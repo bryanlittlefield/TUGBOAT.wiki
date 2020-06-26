@@ -16,4 +16,4 @@ db:
         - ./var/lib/mysql:/var/lib/mysql
 ```
 
-> Currently TUGBOAT supports MySQL 5.5, 5.6, 5.7 and PHP Versions 5.6, 7.0, 7.1, 7.2
+> Currently TUGBOAT supports MySQL 5.5, 5.6, 5.7 and PHP Versions 5.6, 7.0, 7.1, 7.2,7.3,7.4
