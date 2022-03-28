@@ -1,7 +1,7 @@
 Update your wp-config.php file using this guide:
 
 ```
-// ** MySQL settings - You can get this info from your web host ** //
+// ** MySQL settings - You can get this info from the .env file ** //
 /** The name of the database for WordPress */
 define( 'DB_NAME', 'dev' );
 
