@@ -1,11 +1,11 @@
 **Actions:**
 
-1. Pull Git Branchs
+1. Pull Git Branches
 1. Rename Docker Files
 1. Building Test TUGBOAT File Structure
 1. Removing Unused Directories/Files
-1. Update docker-compose.yml file to use Dockerfiles
-1. Runs docker-compose up -d
+1. Update `docker-compose.yml` file to use Dockerfiles
+1. Runs `docker-compose up -d`
 
 
 ***
