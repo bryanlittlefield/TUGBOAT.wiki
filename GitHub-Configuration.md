@@ -1,4 +1,4 @@
-TUGBOAT's docker-compose file utlizies the following ENV variables to auto download our pull latest repos into your web root so that you can be up and running on your project upon the initialization of your environment.
+TUGBOAT's docker-compose file utlizies the following ENV variables to auto download or pull repos into your web root so that you can be up and running on your project upon the initialization of your environment.
 
 Include the following ENV variables in your docker-compose.yml file (A full example will be shown below)
 
