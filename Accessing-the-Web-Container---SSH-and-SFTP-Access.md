@@ -1,6 +1,11 @@
-## SSH Logins
+## Access the Web Container
 - **root**: `docker exec -i -t [container-name] bash`
 - **dev**: `docker exec -i -t  -u dev [container-name] bash`
+
+> or for `zsh`
+
+- **root**: `docker exec -i -t [container-name] zsh`
+- **dev**: `docker exec -i -t  -u dev [container-name] zsh`
 
 - - - -
 
