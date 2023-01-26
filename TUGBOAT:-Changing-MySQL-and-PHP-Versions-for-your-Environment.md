@@ -1,4 +1,4 @@
-Within the `.env` file you can specify which version of php/mysql you would like to use by editing the `PHP_VERSION||MYSQL_VERSION` environment variable. You also can edit the `docker-compose.yml` file directly (not recommended) to declare the image you would like to pull  (see below)
+Within the `.env` file you can specify which version of php/mysql you would like to use by editing the `PHP_VERSION||MYSQL_VERSION` environment variable. You also can edit the `docker-compose.yml` file directly (not recommended) to declare an older image you would like to pull  (see below)
 
 ```
 web:
