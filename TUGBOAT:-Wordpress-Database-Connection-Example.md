@@ -12,5 +12,5 @@ define( 'DB_USER', 'admin' );
 define( 'DB_PASSWORD', 'admin' );
 
 /** MySQL hostname */
-define( 'DB_HOST', 'my_container_name_1' ); -OR- define( 'DB_HOST', 'mysql' );
+define( 'DB_HOST', 'my_container_name_db' ); -OR- define( 'DB_HOST', 'mysql' );
 ```
