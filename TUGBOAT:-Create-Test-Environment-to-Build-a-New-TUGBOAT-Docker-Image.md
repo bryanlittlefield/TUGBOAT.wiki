@@ -1,3 +1,6 @@
+# Running the script below will fully set up an Environment to Update the Docker Images. 
+> This is intended to be used for contributing to the project. NOT used to Develop with TUGBOAT. 
+
 **Actions:**
 
 1. Pull Git Branches
