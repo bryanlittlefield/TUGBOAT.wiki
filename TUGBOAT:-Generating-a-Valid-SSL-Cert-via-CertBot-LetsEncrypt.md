@@ -1,5 +1,5 @@
 **Run the following command on your Docker host after the TUGBOAT has been built and running**
-> Note: This does not work on a local machine. It is encouraged to build TUGBOAT remotely in the cloud ☁️  :)
+> Note: This does not work on a local machine. It is encouraged to build TUGBOAT remotely in the cloud ☁️  😎 
 
 
 ```
