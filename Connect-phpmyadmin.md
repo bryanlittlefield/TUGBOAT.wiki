@@ -1,4 +1,5 @@
 Use your IP and connect to port 8080
+> Note: Domains will not work
 
 http://xx.xx.xxxx:8080/
 
