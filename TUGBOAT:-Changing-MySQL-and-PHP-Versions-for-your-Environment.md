@@ -1,6 +1,6 @@
 Within the `.env` file you can specify which version of PHP/MySQL you would like to use by editing the `PHP_VERSION||MYSQL_VERSION` environment variable. 
 
-![image](https://user-images.githubusercontent.com/1811675/228357747-537467a7-dd80-45d9-8130-bccde5e9d5bc.png)
+![image](https://user-images.githubusercontent.com/1811675/228357990-2d7ffd83-39bc-41a6-85a7-5a1def4eefc7.png)
 ![image](https://user-images.githubusercontent.com/1811675/228357807-e4b208e5-ec0f-429a-8547-023c997940d3.png)
 
 
