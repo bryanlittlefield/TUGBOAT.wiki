@@ -1,4 +1,4 @@
-**Run docker compose.yml files**
+**Run docker-compose.yml files**
 
 ```
 docker compose up -d
