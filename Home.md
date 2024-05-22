@@ -9,10 +9,22 @@
 ##  Quick Start:
 - Install [Docker](https://docs.docker.com/engine/installation/)
 - Clone [**TUGBOAT**](https://github.com/bryanlittlefield/TUGBOAT) into an empty directory using : `git clone https://github.com/bryanlittlefield/TUGBOAT .`
-- Update to .env to configure the Environment to your liking
+- Update to `.env` to configure the Environment to your liking
 - Using a terminal, navigate to the directory you cloned TUGBOAT into and run `docker compose up -d`
 - Visit `127.0.0.1` or your Remote IP/FQDN `xxx.xx.xx.xxx` | The web root is located locally in `/var/www/html` of your TUGBOAT directory by default. This will sync into your virtual environment
 - Happy Coding!:beers:
 > More advanced access and configurations below.
 
 - - - -
+
+
+## Helpful Articles:
+
+### [Access the Web Container](https://github.com/bryanlittlefield/TUGBOAT/wiki/TUGBOAT:-Accessing-the-Web-Container-via-SSH,-VS-Code:-Docker-Extension,-or-SFTP)
+> This will log you into the Web Container. This is where you will run things like npm, composer, php, laravel-mix, wp-cli, etc
+
+### [Connect to PhpMyAdmin](https://github.com/bryanlittlefield/TUGBOAT/wiki/TUGBOAT:-Connect-phpmyadmin)
+> You can access the DB quickly using PhpMyAdmin in TUGBOAT.
+
+### [Access to Mailhog](https://github.com/bryanlittlefield/TUGBOAT/wiki/TUGBOAT:-Access-to-Mailhog)
+> By default TUGBOAT includes a mailcatcher called Mailhog to capture emails sent by the env.
