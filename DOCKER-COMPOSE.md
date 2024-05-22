@@ -1,19 +1,19 @@
-**Run docker-compose.yml files**
+**Run docker compose.yml files**
 
 ```
-docker-compose up -d
+docker compose up -d
 ```
 
 **Shut down Environment**
 
 ```
-docker-compose down
+docker compose down
 ```
 
 **Rebuild images before starting containers**
 
 ```
-docker-compose up --build
+docker compose up --build
 ```
 
 **Example Compose File (docker-compose.yml)**
