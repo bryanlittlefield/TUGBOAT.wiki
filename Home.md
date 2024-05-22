@@ -21,7 +21,7 @@
 ## Helpful Articles:
 
 ### [Access the Web Container](https://github.com/bryanlittlefield/TUGBOAT/wiki/TUGBOAT:-Accessing-the-Web-Container-via-SSH,-VS-Code:-Docker-Extension,-or-SFTP)
-> This will log you into the Web Container. This is where you will run things like npm, composer, php, laravel-mix, wp-cli, etc
+> The Web Container is where you will run things like `npm`, `composer`, `php`, `laravel-mix`, `wp-cli`, etc
 
 ### [Connect to PhpMyAdmin](https://github.com/bryanlittlefield/TUGBOAT/wiki/TUGBOAT:-Connect-phpmyadmin)
 > You can access the DB quickly using PhpMyAdmin in TUGBOAT.
