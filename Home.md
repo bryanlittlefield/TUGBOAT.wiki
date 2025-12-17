@@ -26,5 +26,5 @@
 ### [Connect to PhpMyAdmin](https://github.com/bryanlittlefield/TUGBOAT/wiki/TUGBOAT:-Connect-phpmyadmin)
 > You can access the DB quickly using PhpMyAdmin in TUGBOAT.
 
-### [Access to Mailhog](https://github.com/bryanlittlefield/TUGBOAT/wiki/TUGBOAT:-Access-to-Mailhog)
-> By default TUGBOAT includes a mailcatcher called Mailhog to capture emails sent by the env.
+### [Access to MailPit](https://github.com/bryanlittlefield/TUGBOAT/wiki/TUGBOAT:-Access-to-MailPit)
+> By default TUGBOAT includes a mailcatcher called MailPit to capture emails sent by the env.
